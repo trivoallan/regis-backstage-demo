@@ -1,0 +1,10 @@
+{
+  "imageRef": "registry-1.docker.io/library/nginx:latest",
+  "digest": "sha256:f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6",
+  "reportUrl": "https://raw.githubusercontent.com/trivoallan/regis-backstage-demo/main/reports/nginx.json",
+  "tier": "Gold",
+  "score": 100,
+  "playbook": "default",
+  "owner": "group:default/team-platform",
+  "system": "shop"
+}
